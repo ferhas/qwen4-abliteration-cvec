@@ -1,0 +1,4 @@
+positive.txt
+negative.txt
+*.json
+__pycache__/
